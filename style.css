@@ -388,7 +388,7 @@ ul {
     font-weight: 800;
     line-height: 1.1;
     margin-bottom: 20px;
-    background: linear-gradient(135deg, #ffffff 10%, var(--accent-primary) 50%, var(--accent-secondary) 100%);
+    background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 45%, #67e8f9 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     filter: drop-shadow(0 0 30px rgba(139, 92, 246, 0.2));
@@ -399,7 +399,7 @@ ul {
     color: var(--text-primary);
     font-weight: 500;
     margin-bottom: 30px;
-    background: linear-gradient(90deg, #ffffff, var(--text-secondary));
+    background: linear-gradient(90deg, #ffffff, #a5b4fc);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }

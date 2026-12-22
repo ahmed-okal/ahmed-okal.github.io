@@ -54,30 +54,24 @@
             <li><a href="#projects">Work</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-    </div>
-
-    <!-- Background Animation Canvas -->
-    <canvas id="bg-canvas"></canvas>
-
     <!-- Hero Section -->
     <section id="hero" class="hero-section">
-        <!-- <div class="hero-bg-overlay"></div> Removed to let canvas show, or keep for darkening -->
         <div class="hero-bg-overlay"></div>
         <div class="container hero-content">
             <h2 class="greeting" data-aos="fade-up" data-aos-delay="100">Hello, I'm</h2>
             <div class="name-wrapper" data-aos="fade-up" data-aos-delay="200">
                 <h1 class="name-headline">Ahmed Okal</h1>
             </div>
-            <h3 class="subtitle" data-aos="fade-up" data-aos-delay="300">Flutter & Mobile Developer</h3>
+            <h3 class="subtitle" data-aos="fade-up" data-aos-delay="300">Flutter &amp; Mobile Developer</h3>
             <p class="description" data-aos="fade-up" data-aos-delay="400">
-                I build high-performance mobile apps with clean architecture and beautiful UI.
+                I build Flutter apps for iOS, Android and desktop: real-time AI voice, offline-first POS terminals, and Arabic text that actually prints correctly.
             </p>
             <div class="cta-buttons" data-aos="fade-up" data-aos-delay="500">
                 <a href="#projects" class="btn btn-primary">View My Work</a>
                 <a href="assets/cv/ahmed_okal_flutter.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
             </div>
         </div>
-        
+
         <div class="scroll-down-indicator">
             <span>Scroll Down</span>
             <i class="fas fa-chevron-down bounce"></i>
@@ -91,7 +85,7 @@
                 <h2 class="section-title">About Me</h2>
                 <div class="section-line"></div>
             </div>
-            
+
             <div class="about-grid">
                 <div class="about-image" data-aos="fade-right">
                     <div class="img-wrapper">
@@ -100,291 +94,120 @@
                 </div>
                 <div class="about-text" data-aos="fade-left">
                     <p>
-                        I am a <strong>Flutter & Mobile Developer</strong> specializing in building high-performance cross-platform mobile apps for Android & iOS. With 3+ years of professional remote experience, I focus on delivering scalable, robust solutions using <strong>Clean Architecture (MVVM/Repository Patterns)</strong> and advanced state management.
+                        I'm a <strong>Flutter developer</strong> with three years of production experience, working remotely with teams in the Netherlands, Saudi Arabia and Egypt. I've shipped apps to both stores from first commit to release: a real-time <strong>AI voice coach</strong> at Taaly, and an <strong>offline-first POS</strong> for restaurants and retail at Business Cube.
                     </p>
                     <p>
-                        I have a proven record of owning the full mobile development lifecycle—from system design and CI/CD pipelines to successful App Store and Google Play releases. I enjoy integrating advanced features like <strong>Generative AI / Voice Agents</strong> and optimizing app performance for smooth, fluid user experiences.
+                        The work I like most sits where the app meets something physical or awkward: audio pipelines that have to stay low-latency, a till that has to keep selling when the internet doesn't, receipts that have to print Arabic on a thermal printer with no font engine. I care about the unglamorous part — tests, error handling, releases that don't page anyone at 2am.
                     </p>
-                    
-                    <!-- Key Highlights from CV -->
+
                     <div class="about-highlights">
                         <div class="highlight-card">
-                            <i class="fas fa-brain highlight-icon"></i>
+                            <i class="fas fa-wave-square highlight-icon"></i>
                             <div>
-                                <h4>Generative AI Voice</h4>
-                                <p>Architected real-time Voice Coach tools with on-device audio pipelines.</p>
+                                <h4>Real-time AI, on device</h4>
+                                <p>Built Taaly's live voice coach: on-device audio, WebSockets, instant pronunciation feedback.</p>
                             </div>
                         </div>
                         <div class="highlight-card">
-                            <i class="fas fa-tachometer-alt highlight-icon"></i>
+                            <i class="fas fa-store highlight-icon"></i>
                             <div>
-                                <h4>Performance Tuning</h4>
-                                <p>Eliminated UI thread blockages, reducing app load times by up to 30%.</p>
+                                <h4>Offline-first POS</h4>
+                                <p>Queued sales locally and synced to Odoo when the shop's connection came back.</p>
                             </div>
                         </div>
                         <div class="highlight-card">
-                            <i class="fas fa-shield-alt highlight-icon"></i>
+                            <i class="fas fa-language highlight-icon"></i>
                             <div>
-                                <h4>Enterprise Clean Code</h4>
-                                <p>Strict separation of concerns, reducing production bugs by 40% via robust tests.</p>
+                                <h4>Arabic and RTL, properly</h4>
+                                <p>12 localized languages at Taaly; an open-source ESC/POS library that shapes Arabic for thermal printers.</p>
                             </div>
                         </div>
                     </div>
-                    
+
                     <div class="stats-row">
                         <div class="stat-item">
                             <span class="stat-number">3+</span>
-                            <span class="stat-label">Years Exp.</span>
+                            <span class="stat-label">Years in production</span>
                         </div>
                         <div class="stat-item">
-                            <span class="stat-number">100%</span>
-                            <span class="stat-label">Satisfaction</span>
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Languages shipped</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Teams, 3 countries</span>
                         </div>
                     </div>
-                    <div class="about-cv-cta" style="margin-top: 35px; display: flex; justify-content: flex-start;">
-                        <a href="cv.html" class="btn btn-outline"><i class="fas fa-file-alt"></i> View Digital & Printable CV</a>
-                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section skills-section">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="section-line"></div>
-            </div>
-            
-            <div class="skills-grid">
-                <!-- Skill Cards -->
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
-                    <!-- SVG Flutter Icon -->
-                    <div class="skill-icon-svg">
-                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-                             <path fill="#42A5F5" d="M57.6 15.8L35.2 38.2 13.5 16.5 57.6 15.8zM57.6 15.8L80.1 38.2 57.6 60.7 35.2 38.2 57.6 15.8z"/>
-                             <path fill="#42A5F5" d="M13.5 67.5L35.2 45.8 57.6 68.3 35.9 90 13.5 67.5z"/>
-                             <path fill="#0D47A1" fill-opacity="0.2" d="M35.2 45.8l22.4 22.5 22.5-22.5-22.5-22.5z"/>
-                         </svg>
-                    </div>
-                    <h3>Flutter</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="150">
-                    <i class="fas fa-code skill-icon" style="color: #00B4AB;"></i>
-                    <h3>Dart</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
-                    <i class="fab fa-android skill-icon" style="color: #3DDC84;"></i>
-                    <h3>Android SDK</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="250">
-                    <i class="fab fa-android skill-icon" style="color: #7f52ff;"></i> 
-                    <h3>Kotlin</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
-                    <i class="fab fa-swift skill-icon" style="color: #F05138;"></i>
-                    <h3>Swift</h3>
-                </div>
-                
-                <!-- NEW SKILLS -->
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="310">
-                    <i class="fas fa-cubes skill-icon" style="color: #FF5252;"></i>
-                    <h3>Bloc</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="320">
-                    <i class="fas fa-box-open skill-icon" style="color: #FFC107;"></i>
-                    <h3>Provider</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="330">
-                    <i class="fas fa-exchange-alt skill-icon" style="color: #9C27B0;"></i>
-                    <h3>GetX</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="340">
-                    <i class="fas fa-water skill-icon" style="color: #03A9F4;"></i>
-                    <h3>Riverpod</h3>
-                </div>
-                 <div class="skill-card" data-aos="zoom-in" data-aos-delay="345">
-                    <i class="fas fa-sitemap skill-icon" style="color: #E91E63;"></i>
-                    <h3>OOP</h3>
-                </div>
-
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="350">
-                    <i class="fas fa-network-wired skill-icon" style="color: #FFCA28;"></i>
-                    <h3>REST APIs</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="400">
-                    <i class="fas fa-fire skill-icon" style="color: #FFA611;"></i>
-                    <h3>Firebase</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="450">
-                    <i class="fas fa-layer-group skill-icon" style="color: #4CAF50;"></i>
-                    <h3>Clean Arc</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="500">
-                    <i class="fab fa-git-alt skill-icon" style="color: #F1502F;"></i>
-                    <h3>Git / GitHub</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="520">
-                    <i class="fas fa-brain skill-icon" style="color: #ec4899;"></i>
-                    <h3>AI Features</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="540">
-                    <i class="fas fa-shield-alt skill-icon" style="color: #00E676;"></i>
-                    <h3>App Security</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="550">
-                    <i class="fas fa-bell skill-icon" style="color: #FF9800;"></i>
-                    <h3>Push Notifications</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="560">
-                    <i class="fas fa-link skill-icon" style="color: #00E5FF;"></i>
-                    <h3>Deep Linking</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="570">
-                    <i class="fas fa-map-marked-alt skill-icon" style="color: #4CAF50;"></i>
-                    <h3>Maps & Location</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="580">
-                    <i class="fas fa-cloud-upload-alt skill-icon" style="color: #2196F3;"></i>
-                    <h3>App Publishing</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="590">
-                    <i class="fas fa-credit-card skill-icon" style="color: #FFB300;"></i>
-                    <h3>Payment Gateways</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="595">
-                    <i class="fas fa-plug skill-icon" style="color: #E040FB;"></i>
-                    <h3>Platform Channels</h3>
-                </div>
-                <!-- Others -->
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="600">
-                    <i class="fas fa-database skill-icon" style="color: #336791;"></i>
-                    <h3>Local Storage</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="650">
-                    <i class="fas fa-vial skill-icon" style="color: #9C27B0;"></i>
-                    <h3>Testing</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="700">
-                    <i class="fas fa-infinity skill-icon" style="color: #2196F3;"></i>
-                    <h3>CI/CD</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="750">
-                    <i class="fab fa-figma skill-icon" style="color: #F24E1E;"></i>
-                    <h3>Figma</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="800">
-                    <i class="fab fa-jira skill-icon" style="color: #0052CC;"></i>
-                    <h3>Jira</h3>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="850">
-                    <i class="fas fa-rocket skill-icon" style="color: #FF5722;"></i>
-                    <h3>Postman</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
+    <!-- Work / case studies -->
     <section id="projects" class="section projects-section">
         <div class="container">
             <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title">Featured Projects</h2>
+                <h2 class="section-title">Selected Work</h2>
                 <div class="section-line"></div>
+                <p class="section-subtitle">Three projects, the problem each one had, and what I did about it.</p>
             </div>
-            
+
             <div class="projects-grid">
-                
-                <!-- Project 1: Taaly -->
+
                 <div class="project-card" data-aos="fade-up">
                     <div class="project-img-container">
-                        <img src="assets/taaly/taaly1.png" alt="Taaly App" class="project-img">
+                        <img src="assets/taaly/taaly1.png" alt="Taaly app" class="project-img">
                     </div>
                     <div class="project-content">
-                        <h3>Taaly</h3>
-                        <p>A comprehensive language learning mobile application available on iOS and Android.</p>
+                        <h3>Taaly — real-time AI voice coach</h3>
+                        <p><strong>The problem:</strong> learners practising a language alone get no feedback on pronunciation. <strong>The constraint:</strong> feedback had to arrive while the learner was still speaking, on a phone, in 12 languages including right-to-left Arabic — and the app talked to a TypeScript/Firebase backend plus a Python AI service.</p>
+                        <p><strong>What I did:</strong> built the Flutter side of the voice loop (on-device audio capture, WebSocket streaming, playback), the localization system that generates the ARB assets and switches layouts between RTL and LTR, and the release pipeline through TestFlight and Play Console. I also traced defects across the backend when the latency came from there rather than the app.</p>
+                        <p><strong>Outcome:</strong> live on both stores, holding 60/120 fps during streaming.</p>
                         <div class="tech-stack">
-                            <span>Flutter</span>
-                            <span>Dart</span>
-                            <span>Mobile</span>
+                            <span>Flutter</span><span>WebSockets</span><span>Audio</span><span>RTL / ARB</span>
                         </div>
                         <div class="project-links-expanded">
                             <a href="https://apps.apple.com/eg/app/taaly/id6451190448" target="_blank" class="store-badge">
                                 <i class="fab fa-app-store-ios"></i> App Store
                             </a>
-                            <a href="https://play.google.com/store/search?q=Taaly&c=apps" target="_blank" class="store-badge">
+                            <a href="https://play.google.com/store/apps/details?id=com.language.taaly" target="_blank" class="store-badge">
                                 <i class="fab fa-google-play"></i> Google Play
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Project 2: Sellfora -->
                 <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="project-img-container">
-                        <img src="assets/sellfora/sellfora.jpeg" alt="Sellfora App" class="project-img">
-                    </div>
-                    <div class="project-content">
-                        <h3>Sellfora</h3>
-                        <p>An innovative E-commerce mobile application delivering seamless shopping experiences.</p>
-                        <div class="tech-stack">
-                            <span>Flutter</span>
-                            <span>E-commerce</span>
-                            <span>API</span>
-                        </div>
-                        <div class="project-links-expanded">
-                            <a href="https://apps.apple.com/eg/app/sellfora-%D8%B3%D9%8A%D9%84%D9%81%D9%88%D8%B1%D8%A7/id6476144510" target="_blank" class="store-badge">
-                                <i class="fab fa-app-store-ios"></i> App Store
-                            </a>
-                            <a href="https://play.google.com/store/apps/details?id=app.sellfora.hybapps" target="_blank" class="store-badge">
-                                <i class="fab fa-google-play"></i> Google Play
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: Tasweer -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-img-container">
-                        <img src="assets/tasweer/tasweer.jpeg" alt="Tasweer App" class="project-img">
-                    </div>
-                    <div class="project-content">
-                        <h3>Tasweer | تصوير</h3>
-                        <p>Photography service app connecting photographers with clients.</p>
-                        <div class="tech-stack">
-                            <span>Flutter</span>
-                            <span>Services</span>
-                            <span>Booking</span>
-                        </div>
-                        <div class="project-links-expanded">
-                            <a href="https://apps.apple.com/eg/app/%D8%AA%D8%B5%D9%88%D9%8A%D8%B1-tasweer/id6648791379" target="_blank" class="store-badge">
-                                <i class="fab fa-app-store-ios"></i> App Store
-                            </a>
-                            <a href="https://play.google.com/store/apps/details?id=com.tasweer.app&pcampaignid=web_share" target="_blank" class="store-badge">
-                                <i class="fab fa-google-play"></i> Google Play
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4: POS Cube -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
                     <div class="project-img-container desktop-img-container">
                         <img src="assets/pos_cube/pos_cube1.jpeg" alt="POS Cube" class="project-img">
                     </div>
                     <div class="project-content">
-                        <h3>POS Cube</h3>
-                        <p>Advanced POS system working across Desktop, Web, and Tablets/iPads.</p>
+                        <h3>POS Cube — offline-first point of sale</h3>
+                        <p><strong>The problem:</strong> a restaurant till cannot stop selling because the internet dropped, and the shop's accounting lives in Odoo. <strong>The constraint:</strong> tablets and desktop terminals, several thermal printers on the shop's Wi-Fi, and a sync that must not duplicate a sale.</p>
+                        <p><strong>What I did:</strong> designed the multi-module Clean Architecture (presentation, domain, data), built the local queue in SQLite/Hive with background sync and conflict handling, and wrote the printer layer that sends a receipt to more than one printer and reports which one took it. Introduced the unit and widget tests that cut post-release defects.</p>
+                        <p><strong>Outcome:</strong> a till that keeps working offline and reconciles with Odoo when the connection returns.</p>
                         <div class="tech-stack">
-                            <span>Flutter Web</span>
-                            <span>Desktop</span>
-                            <span>Tablet</span>
+                            <span>Flutter Desktop</span><span>Odoo ERP</span><span>SQLite</span><span>Thermal printers</span>
                         </div>
                         <div class="project-links-expanded">
                             <a href="https://pos.absat-erp.com/" target="_blank" class="store-badge">
-                                <i class="fas fa-external-link-alt"></i> View Details
+                                <i class="fas fa-external-link-alt"></i> Product page
                             </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-img-container">
+                        <img src="assets/sellfora/sellfora.jpeg" alt="Luma and commerce work" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3>Luma — telehealth, in development</h3>
+                        <p><strong>The problem:</strong> matching patients with psychiatrists needs scheduling, secure messaging and payments in one place, across mobile and an admin surface. <strong>The constraint:</strong> one engineer, three surfaces — Flutter app, Node.js/TypeScript API on Supabase, React dashboard.</p>
+                        <p><strong>What I did:</strong> the Flutter app, the Supabase schema and auth model, and the React admin dashboard, with a shared TypeScript domain layer so the app and the API agree on what an appointment is.</p>
+                        <p><strong>Status:</strong> in active development. No store release yet.</p>
+                        <div class="tech-stack">
+                            <span>Flutter</span><span>Node.js</span><span>Supabase</span><span>React</span>
                         </div>
                     </div>
                 </div>
@@ -393,103 +216,149 @@
         </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- Open source -->
+    <section id="open-source" class="section projects-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Open Source</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Code you can read, run and hold me to.</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-content">
+                        <h3>escpos_receipt</h3>
+                        <p>A Dart package for thermal receipt printers, built around the Arabic problem: Unicode presentation forms with joining rules generated from the Unicode database, bidi ordering for a printer that only prints left to right, CP437/CP1256/CP864 encoding, and dispatch to several printers with per-printer retries. 37 tests, CI, MIT.</p>
+                        <div class="tech-stack"><span>Dart</span><span>ESC/POS</span><span>Arabic shaping</span><span>Unicode</span></div>
+                        <div class="project-links-expanded">
+                            <a href="https://github.com/ahmed-okal/escpos_receipt" target="_blank" class="store-badge"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-content">
+                        <h3>pos_till</h3>
+                        <p>A Flutter point-of-sale till: menu, cart, 14% VAT, and a receipt laid out for 32-column paper. Pure-Dart domain (money in piastres, immutable cart, receipt as data), Riverpod state, 20 tests, CI that builds the web release.</p>
+                        <div class="tech-stack"><span>Flutter</span><span>Riverpod</span><span>Testing</span><span>CI</span></div>
+                        <div class="project-links-expanded">
+                            <a href="https://github.com/ahmed-okal/pos_till" target="_blank" class="store-badge"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
     <section id="experience" class="section experience-section">
         <div class="container">
             <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title">Highlights & Experience</h2>
+                <h2 class="section-title">Experience</h2>
                 <div class="section-line"></div>
             </div>
-            
             <div class="timeline">
                 <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="timeline-icon"><i class="fas fa-microphone-alt"></i></div>
                     <div class="timeline-content">
-                        <h3>Real Production Apps</h3>
-                        <p>Delivered multiple high-quality apps to App Store and Google Play, serving real users.</p>
+                        <h3>Taaly — Mobile Application Developer (Flutter)</h3>
+                        <p><strong>Oct 2025 – Present · Netherlands, remote</strong></p>
+                        <p>Real-time AI voice coach on iOS and Android: on-device audio pipelines, WebSocket streaming, 12 localized languages with RTL, performance work with DevTools, and the store releases.</p>
                     </div>
                 </div>
                 <div class="timeline-item" data-aos="fade-right">
-                    <div class="timeline-icon"><i class="fas fa-layer-group"></i></div>
+                    <div class="timeline-icon"><i class="fas fa-cash-register"></i></div>
                     <div class="timeline-content">
-                        <h3>Cross-Platform Mastery</h3>
-                        <p>Expertise in creating seamless experiences across iOS, Android, Web, and Desktop using Flutter.</p>
+                        <h3>Business Cube — Mobile Application Developer (Flutter)</h3>
+                        <p><strong>Sep 2024 – Mar 2026 · Saudi Arabia, remote contract</strong></p>
+                        <p>Enterprise and commercial POS apps in a multi-module Clean Architecture: offline-first sync, Odoo ERP/POS integration, thermal receipt printing, and the automated tests that cut post-release defects. Ran concurrently with the start of Taaly, both remote contracts.</p>
                     </div>
                 </div>
                 <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-icon"><i class="fas fa-building"></i></div>
+                    <div class="timeline-icon"><i class="fas fa-shopping-bag"></i></div>
                     <div class="timeline-content">
-                        <h3>Enterprise Solutions</h3>
-                        <p>Building scalable, maintainable architecture for complex enterprise-level systems.</p>
+                        <h3>Dream Soft — Mobile Application Developer (Flutter)</h3>
+                        <p><strong>Nov 2023 – Sep 2024 · Egypt</strong></p>
+                        <p>E-commerce, sports booking and fitness apps end to end: Apple Pay and Moyasar payments, QR access control, push notifications, and the store releases.</p>
                     </div>
                 </div>
                 <div class="timeline-item" data-aos="fade-right">
                     <div class="timeline-icon"><i class="fas fa-tachometer-alt"></i></div>
                     <div class="timeline-content">
-                        <h3>Performance Focused</h3>
-                        <p>Optimizing for 60fps performance, battery efficiency, and smooth animations.</p>
+                        <h3>Olspark — Mobile Application Developer (Flutter)</h3>
+                        <p><strong>Jun 2023 – Nov 2023 · Egypt</strong></p>
+                        <p>Removed main-thread bottlenecks and redundant rebuilds in existing production apps, and turned Figma systems into responsive Material and Cupertino interfaces.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Skills -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">What I Work With</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-mobile-alt skill-icon" style="color: #42A5F5;"></i><h3>Flutter</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-code skill-icon" style="color: #00B4AB;"></i><h3>Dart</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-layer-group skill-icon" style="color: #4CAF50;"></i><h3>Clean Architecture</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-cubes skill-icon" style="color: #FF5252;"></i><h3>BLoC / Cubit</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-water skill-icon" style="color: #03A9F4;"></i><h3>Riverpod</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-exchange-alt skill-icon" style="color: #9C27B0;"></i><h3>GetX</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-network-wired skill-icon" style="color: #FFCA28;"></i><h3>REST &amp; WebSockets</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-database skill-icon" style="color: #336791;"></i><h3>SQLite / Hive</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-fire skill-icon" style="color: #FFA611;"></i><h3>Firebase</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-cash-register skill-icon" style="color: #8D6E63;"></i><h3>Odoo ERP / POS</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-credit-card skill-icon" style="color: #FFB300;"></i><h3>Payments</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-language skill-icon" style="color: #E91E63;"></i><h3>RTL / Localization</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-vial skill-icon" style="color: #9C27B0;"></i><h3>Testing</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-infinity skill-icon" style="color: #2196F3;"></i><h3>CI / CD</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fas fa-rocket skill-icon" style="color: #FF5722;"></i><h3>App Store &amp; Play</h3></div>
+                <div class="skill-card" data-aos="zoom-in"><i class="fab fa-node-js skill-icon" style="color: #68A063;"></i><h3>TypeScript / Node</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
     <section id="contact" class="section contact-section">
         <div class="container">
             <div class="section-header" data-aos="fade-up">
                 <h2 class="section-title">Get In Touch</h2>
                 <div class="section-line"></div>
-                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Feel free to reach out for collaborations or just a friendly hello.</p>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Open to remote and international contracts. Based in Tanta, Egypt (UTC+2).</p>
             </div>
-            
             <div class="contact-grid">
                 <a href="mailto:ahmedmdokal@gmail.com" class="contact-card" data-aos="flip-up">
-                    <div class="icon-box">
-                        <i class="fas fa-envelope"></i>
-                    </div>
+                    <div class="icon-box"><i class="fas fa-envelope"></i></div>
                     <h3>Email</h3>
                     <p>ahmedmdokal@gmail.com</p>
                 </a>
-                
                 <a href="https://wa.me/+201068609852" target="_blank" class="contact-card" data-aos="flip-up" data-aos-delay="100">
-                    <div class="icon-box">
-                        <i class="fab fa-whatsapp"></i>
-                    </div>
+                    <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
                     <h3>WhatsApp</h3>
                     <p>+20 10 686 098 52</p>
                 </a>
-                
                 <a href="https://www.linkedin.com/in/ahmed-okal/" target="_blank" class="contact-card" data-aos="flip-up" data-aos-delay="200">
-                    <div class="icon-box">
-                        <i class="fab fa-linkedin-in"></i>
-                    </div>
+                    <div class="icon-box"><i class="fab fa-linkedin-in"></i></div>
                     <h3>LinkedIn</h3>
                     <p>Ahmed Okal</p>
                 </a>
-                
                 <a href="https://github.com/ahmed-okal" target="_blank" class="contact-card" data-aos="flip-up" data-aos-delay="300">
-                    <div class="icon-box">
-                        <i class="fab fa-github"></i>
-                    </div>
+                    <div class="icon-box"><i class="fab fa-github"></i></div>
                     <h3>GitHub</h3>
                     <p>ahmed-okal</p>
                 </a>
-
-                <a href="https://www.facebook.com/ahmedm.okal.71/" target="_blank" class="contact-card" data-aos="flip-up" data-aos-delay="400">
-                    <div class="icon-box">
-                        <i class="fab fa-facebook-f"></i>
-                    </div>
-                    <h3>Facebook</h3>
-                    <p>Ahmed M. Okal</p>
+                <a href="assets/cv/ahmed_okal_flutter.pdf" download class="contact-card" data-aos="flip-up" data-aos-delay="400">
+                    <div class="icon-box"><i class="fas fa-file-pdf"></i></div>
+                    <h3>CV</h3>
+                    <p>PDF, two pages</p>
                 </a>
-
-                <a href="https://www.instagram.com/ahmed_m_okal/" target="_blank" class="contact-card" data-aos="flip-up" data-aos-delay="500">
-                    <div class="icon-box">
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                    <h3>Instagram</h3>
-                    <p>@ahmed_m_okal</p>
+                <a href="cv.html" class="contact-card" data-aos="flip-up" data-aos-delay="500">
+                    <div class="icon-box"><i class="fas fa-file-alt"></i></div>
+                    <h3>Digital CV</h3>
+                    <p>Read it in the browser</p>
                 </a>
             </div>
         </div>
@@ -499,19 +368,17 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p>&copy; 2025 Ahmed Okal. Built with passion & code.</p>
+                <p>&copy; 2026 Ahmed Okal. Flutter developer, Tanta, Egypt.</p>
                 <div class="social-links-mini">
                     <a href="https://github.com/ahmed-okal" target="_blank"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/ahmed-okal/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:ahmedmdokal@gmail.com"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
