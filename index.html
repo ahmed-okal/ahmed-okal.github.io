@@ -54,6 +54,10 @@
             <li><a href="#projects">Work</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+    </div>
+
+    <!-- Background Animation Canvas -->
+    <canvas id="bg-canvas"></canvas>
     <!-- Hero Section -->
     <section id="hero" class="hero-section">
         <div class="hero-bg-overlay"></div>
@@ -379,6 +383,14 @@
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      // If the animation library is blocked, show the content instead of hiding it.
+      if (typeof AOS === 'undefined') {
+        document.querySelectorAll('[data-aos]').forEach(function (el) {
+          el.removeAttribute('data-aos');
+        });
+      }
+    </script>
     <script src="script.js"></script>
 </body>
 </html>
